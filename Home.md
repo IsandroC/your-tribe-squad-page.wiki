@@ -1,1 +1,1 @@
-Welcome to the your-tribe-squad-page wiki!
+Welkom op de wiki van onze squad page. Hier kunt u alle progressie vinden van onze squad page.
