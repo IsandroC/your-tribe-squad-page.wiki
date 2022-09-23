@@ -1,4 +1,4 @@
-# Persoonlijke reflectie
+# Leerdoelen
 
 Aan het begin van deze sprint had ik een paar leerdoelen opgeschreven waar ik graag aan wilde werken, deze leerdoelen waren:
 1. Ik wil mijn kennis op het gebied van HTML, CSS en JS uitbreiden.
